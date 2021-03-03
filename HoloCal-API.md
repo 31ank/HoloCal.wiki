@@ -10,8 +10,10 @@ paramter|value|description|required
 week|this|Returns all streams for the current week|yes
 week|next|not implemented yet|no
 week|last|not implemented yet|no
-timezone|-01:00|Returns all streams in timezone GMT-01:00|no
-timezone|\01:00|Returns all streams in timezone GMT+01:00 ("+" got replaced with backslash "\\" because you cannot use "+" in URL as value)|no
+timezone|-01:00|Returns all streams in timezone GMT-01:00|no*
+timezone|\02:00|Returns all streams in timezone GMT+02:00 ("+" got replaced with backslash "\\" because you cannot use "+" in URL as value)|no*
+
+*without a specific timezone the server will always reply in GMT+01:00
 
 Example:<br>
 https://holocal.tv/api/streams.php?week=this&timezone=\03:00<br>
